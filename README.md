@@ -18,7 +18,7 @@ TechZone is a beginner-friendly computer shop website developed using **HTML, CS
 ![image alt](https://github.com/Sameera0242/TechZone-Computer-Shop-website/blob/78a420f26da82862698996100562b6c3d43cd1b5/Images/Services%20and%20price%20list.png)
 
 - 📞 Contact information section.
-![image alt](
+![image alt](https://github.com/Sameera0242/TechZone-Computer-Shop-website/blob/01112d61e61a9204a2fa459f93816a3b20a75b15/Images/Contact%20us.png)
   
 - 📱 Responsive design for different screen sizes.
 - 🎨 Modern layout with hover effects and animations.
