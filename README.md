@@ -1,2 +1,58 @@
-# TechZone-Computer-Shop-website
-A responsive computer shop website built using HTML, CSS, and JavaScript, featuring product listings, a price table, services, and interactive shopping cart functionality.
+# 💻 TechZone – Computer Shop Website
+
+## 📌 Project Description
+
+TechZone is a beginner-friendly computer shop website developed using **HTML, CSS, and JavaScript**. It provides a simple and user-friendly interface where visitors can explore computer products, view prices, learn about available services, and add products to a shopping cart.
+
+## ✨ Features
+
+- 🏠 Home page with a welcome section.
+- ![image alt] (
+- 🛒 Product section with images and Add to Cart buttons.
+- 🔢 Shopping cart counter.
+- 🔧 Computer repair and technical services section.
+- 💰 Product price list in a table.
+- 📞 Contact information section.
+- 📱 Responsive design for different screen sizes.
+- 🎨 Modern layout with hover effects and animations.
+
+## 🛠️ Technologies Used
+
+- **HTML5** – Website structure.
+- **CSS3** – Styling, layouts, animations, and responsive design.
+- **JavaScript** – Shopping cart counter and interactive functionality.
+
+
+
+## 🚀 How to Run the Project
+
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Locate the `index.html` file.
+4. Open it in your web browser.
+5. Explore the TechZone Computer Shop website.
+
+## 📚 What I Learned
+
+Through this project, I improved my understanding of:
+
+- Creating website structures using HTML.
+- Styling web pages using CSS.
+- Using CSS Grid for product layouts.
+- Implementing responsive web design with media queries.
+- Adding JavaScript functions and click events.
+- Updating HTML elements dynamically using the DOM.
+- Creating interactive shopping cart functionality.
+- Organizing a website using separate HTML, CSS, and JavaScript files.
+
+## 🎯 Project Purpose
+
+This project was developed as a practical learning experience to strengthen my front-end web development skills and understand how HTML, CSS, and JavaScript work together to create an interactive website.
+
+## 👨‍💻 Author
+
+Sameera Madhushan
+
+Aspiring IT Professional | Software Developer
+
+⭐ If you like this project, feel free to explore the repository!
