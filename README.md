@@ -7,7 +7,7 @@ TechZone is a beginner-friendly computer shop website developed using **HTML, CS
 ## ✨ Features
 
 - 🏠 Home page with a welcome section.
-- ![image alt] (
+- ![image alt] (https://github.com/Sameera0242/TechZone-Computer-Shop-website/blob/1692c0421f7767ce6b4050335da9c71f69724a8f/Images/Home.png)
 - 🛒 Product section with images and Add to Cart buttons.
 - 🔢 Shopping cart counter.
 - 🔧 Computer repair and technical services section.
